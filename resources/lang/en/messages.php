@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'tasks' => 'Theses',
+    'create_task' => 'Create new thesis',
+    'title_hr' => 'Title (Croatian)',
+    'title_en' => 'Title (English)',
+    'description_hr' => 'Assignment (Croatian)',
+    'description_en' => 'Assignment (English)',
+    'study_type' => 'Study type',
+    'strucni' => 'Professional',
+    'preddiplomski' => 'Undergraduate',
+    'diplomski' => 'Graduate',
+    'save' => 'Save',
+    'my_tasks' => 'My theses',
+    'available_tasks' => 'Available theses',
+    'apply' => 'Apply',
+    'applications' => 'Applications',
+    'students' => 'Students',
+    'accept' => 'Accept',
+    'role' => 'Role',
+    'admin' => 'Admin',
+    'teacher' => 'Teacher',
+    'student' => 'Student',
+    'users' => 'Users',
+    'change_role' => 'Change role',
+];

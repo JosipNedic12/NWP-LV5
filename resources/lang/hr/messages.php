@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'tasks' => 'Radovi',
+    'create_task' => 'Dodaj novi rad',
+    'title_hr' => 'Naziv rada (hrvatski)',
+    'title_en' => 'Naziv rada (engleski)',
+    'description_hr' => 'Zadatak rada (hrvatski)',
+    'description_en' => 'Zadatak rada (engleski)',
+    'study_type' => 'Tip studija',
+    'strucni' => 'Stručni',
+    'preddiplomski' => 'Preddiplomski',
+    'diplomski' => 'Diplomski',
+    'save' => 'Spremi',
+    'my_tasks' => 'Moji radovi',
+    'available_tasks' => 'Dostupni radovi',
+    'apply' => 'Prijavi se',
+    'applications' => 'Prijave',
+    'students' => 'Studenti',
+    'accept' => 'Prihvati',
+    'role' => 'Uloga',
+    'admin' => 'Admin',
+    'teacher' => 'Nastavnik',
+    'student' => 'Student',
+    'users' => 'Korisnici',
+    'change_role' => 'Promijeni ulogu',
+];
