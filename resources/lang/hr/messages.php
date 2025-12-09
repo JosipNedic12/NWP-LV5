@@ -24,4 +24,5 @@ return [
     'student' => 'Student',
     'users' => 'Korisnici',
     'change_role' => 'Promijeni ulogu',
+    'Name' => 'Ime',
 ];
